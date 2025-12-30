@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asesor de Imagen Masculino</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }body {
+  font-family: 'Inter', sans-serif;
+  background-color: #111;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+h1, h2, h3 {
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+}
+
+p {
+  font-size: 1.05rem;
+  color: #cfcfcf;
+  margin-bottom: 20px;
+}
+
+section {
+  margin-bottom: 70px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid #777;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #fff;
+  color: #111;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.service {
+  border: 1px solid #2a2a2a;
+  padding: 25px;
+}
+
+footer {
+  border-top: 1px solid #2a2a2a;
+  padding: 30px 20px;
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+  </style>
+</head>
+<body>  <div class="container"><section>
+  <h1>imagenmasculina</h1>
+  <p>Te ayudo a construir una imagen masculina segura y auténtica, alineada con quién sos y lo que querés proyectar. Sin disfraces, sin exagerar, con criterio y estilo real.</p>
+  <a href="#contacto" class="btn">Reservar asesoría</a>
+</section>
+
+<section>
+  <h2>Sobre mí</h2>
+  <p>Soy asesor de imagen especializado en hombres que quieren ganar seguridad a través de su imagen. Trabajo de forma cercana y práctica, enfocándome en lo que realmente funciona para tu día a día.</p>
+  <p>Mi objetivo es que te vistas con confianza, coherencia y comodidad, proyectando quién sos sin exagerar.</p>
+</section>
+
+<section>
+  <h2>Servicios</h2>
+  <div class="services">
+    <div class="service">
+      <h3>Asesoría integral</h3>
+      <p>Analizamos tu estilo, cuerpo, colores y objetivos para construir una imagen sólida y auténtica.</p>
+    </div>
+    <div class="service">
+      <h3>Análisis de color</h3>
+      <p>Identificamos los colores que mejor te favorecen y cómo aplicarlos fácilmente.</p>
+    </div>
+    <div class="service">
+      <h3>Guardarropa</h3>
+      <p>Optimizamos tus prendas para que tengas combinaciones claras y funcionales.</p>
+    </div>
+    <div class="service">
+      <h3>Asesoría online</h3>
+      <p>Sesiones personalizadas a distancia, simples y efectivas.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Mi enfoque</h2>
+  <p>Elegancia casual, simple y masculina. Vestir bien no es llamar la atención, es transmitir seguridad sin decir una palabra.</p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Si sentís que tu imagen no refleja quién sos o querés mejorar sin complicarte, escribime.</p>
+  <a href="https://wa.me/543794650310?text=Hola%2C%20quiero%20una%20asesor%C3%ADa%20de%20imagen" class="btn" target="_blank">Contactar por WhatsApp</a>
+</section>
+
+  </div>  <footer>
+    © imagenmasculina
+  </footer></body>
+</html>
